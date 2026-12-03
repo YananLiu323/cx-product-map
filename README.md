@@ -4,6 +4,8 @@
 
 每一版按整套产品归档，不按单个模块拆成不同版本。
 
+公司交付资料统一在 [interaction-design · Agent复现 · CX](https://github.com/DreamSoul-AI/interaction-design/tree/main/Agent%E5%A4%8D%E7%8E%B0/CX) 维护。本仓保留历史与[在线产品文档](https://YananLiu323.github.io/cx-product-map/)的发布能力；两个仓库不会自动相互同步。
+
 ## 项目说明与更新规则
 
 - [项目说明](项目说明.md)：资料范围、代码与设计的关系。
@@ -15,7 +17,7 @@
 
 现有资料已建立独立目录；完整 `.fig`、阶段 Figma 副本与恢复验证尚待补齐。**V1 当前为资料整理版，尚未达到完整可恢复归档标准。**
 
-[进入 V1 全部资料](版本/V1/README.md) · [先看缺失清单](版本/V1/缺失清单.md) · [V1 资料包（发布草稿，需维护权限）](https://github.com/yananliu259-coder/cx-product-map/releases)
+[进入 V1 全部资料](版本/V1/README.md) · [先看缺失清单](版本/V1/缺失清单.md) · [V1 资料包（发布草稿，需维护权限）](https://github.com/YananLiu323/cx-product-map/releases)
 
 ## 历史版本
 
@@ -25,6 +27,6 @@
 
 ## 原有入口
 
-[原首页说明](版本/V1/原有文件/README.md) · [原在线产品报告](https://yananliu259-coder.github.io/cx-product-map/) · [原提交记录](https://github.com/yananliu259-coder/cx-product-map/commits/main/)
+[原首页说明](版本/V1/原有文件/README.md) · [原在线产品报告](https://YananLiu323.github.io/cx-product-map/) · [原提交记录](https://github.com/YananLiu323/cx-product-map/commits/main/)
 
 原在线报告是持续更新的工作入口，目前不是已经冻结的 V1 网页。
