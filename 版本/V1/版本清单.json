@@ -3,7 +3,7 @@
   "title": "CX 产品复现",
   "prepared_date": "2026-11-23",
   "status": "资料整理版；完整设计归档待补齐",
-  "repository": "https://github.com/yananliu259-coder/cx-product-map",
+  "repository": "https://github.com/YananLiu323/cx-product-map",
   "baseline_commit": "9767b0af3410653da9d97fd4abc8e2f6e21b2c22",
   "original_files": [
     {
@@ -58,8 +58,8 @@
     },
     {
       "path": "原有文件/README.md",
-      "sha256": "8bdf9abcc676eb1a179b284c8724f6e9a689ab0bc81454233840e55f169e5623",
-      "bytes": 2216
+      "sha256": "7da5835a1cc7c6b5a8a7c9191add8dcb92f695e8361bc0324cd243e6da8563f7",
+      "bytes": 2198
     },
     {
       "path": "原有文件/build_site.py",
@@ -78,8 +78,8 @@
     },
     {
       "path": "原有文件/site_template.html",
-      "sha256": "22e264e07c5327d899639522419191ad75f78ebc3f26d584107cac55063e54f3",
-      "bytes": 3762
+      "sha256": "13455dffabe2e400084e766ce60e02b1f1c2a410ab5ec9db3d95e3dc0c43cdba",
+      "bytes": 3756
     },
     {
       "path": "原有文件/test_build_site.py",
@@ -118,7 +118,7 @@
   },
   "release": {
     "tag": null,
-    "url": "https://github.com/yananliu259-coder/cx-product-map/releases",
+    "url": "https://github.com/YananLiu323/cx-product-map/releases",
     "published": false,
     "draft": true,
     "draft_id": 455103786,
@@ -136,5 +136,10 @@
     "sha256": "72ad9f937248297eddd6494699db340bf8746afd391975190dec429e9469cb26",
     "public_upload_authorized": true
   },
-  "missing_list": "缺失清单.md"
+  "missing_list": "缺失清单.md",
+  "link_correction": {
+    "date": "2026-12-03",
+    "scope": "仓库及网页旧账号链接更正；不代表新增产品验收",
+    "original_snapshot_commit": "9767b0af3410653da9d97fd4abc8e2f6e21b2c22"
+  }
 }

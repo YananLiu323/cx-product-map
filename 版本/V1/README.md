@@ -21,7 +21,7 @@
 
 ## 下载与恢复
 
-[V1 发布草稿](https://github.com/yananliu259-coder/cx-product-map/releases)（需仓库维护权限）。正式版本尚未发布；完整归档计划提供 `CX-V1.zip` 和 `CX-V1.fig`，当前不能提供不存在的 `.fig` 下载链接。
+[V1 发布草稿](https://github.com/YananLiu323/cx-product-map/releases)（需仓库维护权限）。正式版本尚未发布；完整归档计划提供 `CX-V1.zip` 和 `CX-V1.fig`，当前不能提供不存在的 `.fig` 下载链接。
 
 已上传 `CX-V1.zip`（约 265 MB），内含已收录资料、CX 参考构建资源及缺失说明。它不含 `.fig`，不能替代完整设计备份。校验值见在线版本清单与草稿附件 `SHA256SUMS.txt`。包内状态说明是打包时记录，当前上传状态以本页为准。
 
